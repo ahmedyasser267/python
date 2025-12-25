@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 أكاديمية بايثون للأطفال - يقين</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .top-banner {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+            text-align: center;
+            border: 3px solid #ffb3ba;
+            animation: slideDown 0.8s ease;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .yaqeen-logo {
+            max-width: 250px;
+            margin: 0 auto 20px;
+            animation: floatLogo 3s ease-in-out infinite;
+        }
+
+        .yaqeen-logo img {
+            width: 100%;
+            height: auto;
+            border-radius: 50%;
+            border: 4px solid #ffb3ba;
+            box-shadow: 0 5px 20px rgba(255, 179, 186, 0.4);
+            object-fit: cover;
+        }
+
+        @keyframes floatLogo {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .instructor-section {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffe3e8 100%);
+            border: 2px solid #ffb3ba;
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .instructor-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #ff9fa5;
+            background: linear-gradient(135deg, #ffb3ba, #ffccd0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: gentlePulse 2s ease infinite;
+            box-shadow: 0 8px 20px rgba(255, 179, 186, 0.4);
+            overflow: hidden;
+            object-fit: cover;
+        }
+
+        .instructor-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        @keyframes gentlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .instructor-info {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+        }
+
+        .instructor-info h3 {
+            color: #333;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .instructor-info p {
+            color: #e85d75;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .social-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff9fa5 0%, #ffb3ba 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin: 10px 5px;
+            box-shadow: 0 3px 10px rgba(255, 159, 165, 0.3);
+        }
+
+        .social-btn.whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+        }
+
+        .social-btn.whatsapp:hover {
+            background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+        }
+
+        .social-btn:hover {
+            background: linear-gradient(135deg, #ff8a91 0%, #ff9fa5 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 159, 165, 0.4);
+        }
+
+        .video-section {
+            background: white;
+            border: 3px solid #ffccd0;
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            animation: fadeIn 1.2s ease;
+        }
+
+        .video-section h2 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            background: #f5f5f5;
+            border: 2px solid #ffb3ba;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+            border: 3px solid #ffb3ba;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            animation: gentleBounce 2s ease infinite;
+        }
+
+        @keyframes gentleBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .subtitle {
+            color: #e85d75;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .tab-btn {
+            background: white;
+            border: 2px solid #ffccd0;
+            padding: 15px 25px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            color: #555;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .tab-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 179, 186, 0.3);
+            background: #fff5f7;
+            border-color: #ffb3ba;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #ffb3ba 0%, #ffc9d0 100%);
+            color: white;
+            transform: scale(1.05);
+            border-color: #ff9fa5;
+        }
+
+        .content-section {
+            display: none;
+            animation: slideUp 0.5s ease;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .lesson-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 2px solid #ffccd0;
+        }
+
+        .lesson-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 179, 186, 0.2);
+        }
+
+        .lesson-title {
+            color: #e85d75;
+            font-size: 2em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 3px solid #ffccd0;
+            padding-bottom: 15px;
+        }
+
+        .lesson-desc {
+            color: #666;
+            font-size: 1.15em;
+            margin-bottom: 20px;
+            line-height: 1.8;
+            background: #fff5f7;
+            padding: 15px;
+            border-radius: 10px;
+            border-right: 4px solid #ffb3ba;
+        }
+
+        .code-block {
+            background: #1e1e1e;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .code-header {
+            background: linear-gradient(135deg, #ffb3ba 0%, #ffc9d0 100%);
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .code-title {
+            color: white;
+            font-weight: bold;
+            font-size: 0.95em;
+        }
+
+        .code-example {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 25px;
+            font-family: 'Courier New', monospace;
+            direction: ltr;
+            text-align: left;
+            overflow-x: auto;
+            font-size: 1.05em;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .output {
+            background: #f0f9ff;
+            border-right: 4px solid #91d18b;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            direction: ltr;
+            text-align: left;
+            color: #2d5016;
+            font-size: 1.05em;
+        }
+
+        .output::before {
+            content: '💻 النتيجة:';
+            display: block;
+            font-weight: bold;
+            color: #e85d75;
+            margin-bottom: 12px;
+            direction: rtl;
+            font-size: 1.1em;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .copy-btn {
+            background: white;
+            color: #e85d75;
+            border: 2px solid #ffb3ba;
+            padding: 10px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .copy-btn:hover {
+            background: #fff5f7;
+            transform: scale(1.05);
+        }
+
+        .try-btn {
+            background: linear-gradient(135deg, #ffb3ba 0%, #ffc9d0 100%);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .try-btn:hover {
+            background: linear-gradient(135deg, #ff9fa5 0%, #ffb3ba 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 179, 186, 0.4);
+        }
+
+        .homework {
+            background: linear-gradient(135deg, #fff9e6 0%, #ffe6cc 100%);
+            border: 3px solid #ffd699;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+        }
+
+        .homework h3 {
+            color: #cc7a00;
+            font-size: 1.6em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .homework-item {
+            background: white;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 10px;
+            border-right: 4px solid #ffb366;
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .keyword { color: #ff9fa5; font-weight: bold; }
+        .string { color: #91d18b; }
+        .function { color: #ffc575; }
+        .comment { color: #7a7a7a; font-style: italic; }
+        .number { color: #8eb4f5; }
+
+        .tips-box {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border: 3px solid #90caf9;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .tips-box h4 {
+            color: #1976d2;
+            font-size: 1.4em;
+            margin-bottom: 12px;
+        }
+
+        .tips-box ul {
+            margin-right: 25px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .tips-box li {
+            margin: 8px 0;
+            font-size: 1.05em;
+        }
+
+        .example-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .mini-example {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffe3e8 100%);
+            padding: 20px;
+            border-radius: 15px;
+            border: 2px solid #ffccd0;
+            transition: transform 0.3s ease;
+        }
+
+        .mini-example:hover {
+            transform: scale(1.03);
+            box-shadow: 0 5px 15px rgba(255, 179, 186, 0.3);
+        }
+
+        .mini-example h4 {
+            color: #e85d75;
+            margin-bottom: 12px;
+            font-size: 1.2em;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #f0f0f0;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ffb3ba 0%, #ffc9d0 100%);
+            width: 0%;
+            animation: progressMove 3s ease infinite;
+        }
+
+        @keyframes progressMove {
+            0% { width: 0%; }
+            50% { width: 100%; }
+            100% { width: 0%; }
+        }
+
+        .problem-section {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+            border: 3px solid #ce93d8;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+        }
+
+        .problem-section h3 {
+            color: #7b1fa2;
+            font-size: 1.7em;
+            margin-bottom: 15px;
+        }
+
+        .solution-btn {
+            background: #9c27b0;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .solution-btn:hover {
+            background: #7b1fa2;
+            transform: scale(1.05);
+        }
+
+        .solution {
+            display: none;
+            margin-top: 20px;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .solution.show {
+            display: block;
+        }
+
+        footer {
+            background: white;
+            color: #333;
+            text-align: center;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 40px;
+            border: 3px solid #ffccd0;
+        }
+
+        footer strong {
+            color: #e85d75;
+        }
+
+        .floating-emoji {
+            position: fixed;
+            font-size: 2em;
+            pointer-events: none;
+            animation: floatUp 4s ease-in-out infinite;
+            opacity: 0.7;
+            z-index: 1000;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            50% { opacity: 0.7; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+
+        /* زر الواتساب العائم */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 30px;
+            left: 30px;
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            animation: pulse 2s ease infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+            background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 4px 25px rgba(37, 211, 102, 0.7);
+            }
+        }
+
+        .whatsapp-float::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: rgba(37, 211, 102, 0.3);
+            animation: ripple 2s ease infinite;
+        }
+
+        @keyframes ripple {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- يقين Logo و معلومات المدرب -->
+        <div class="top-banner">
+            <div class="yaqeen-logo">
+                <img src="acdemy logo .png" alt="أكاديمية يقين TECHNOLOGY" style="width: 200px; height: 200px;">
+            </div>
+            <h2 style='color:#e85d75; font-size: 2.5em; margin-top: 15px;'>🎯 أكاديمية يقين TECHNOLOGY 🎯</h2>
+        </div>
+
+        <div class="instructor-section">
+            <div class="instructor-photo">
+                <img src="ahmed yasser.png" alt="المهندس أحمد ياسر">
+            </div>
+            <div class="instructor-info">
+                <h3>🎓 إهداء من المهندس أحمد ياسر</h3>
+                <p>💻 Software Engineer</p>
+                <p>🏆 أكاديمية يقين للبرمجة</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61566310145283&locale=ar_AR" target="_blank" class="social-btn">
+                        📘 تابعنا على Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+
+        <header>
+            <h1>🐍 أكاديمية بايثون الشاملة للأطفال 🚀</h1>
+            <p class="subtitle">رحلتك الكاملة لاحتراف البرمجة بأسلوب ممتع وسهل!</p>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('basics')">📚 الأساسيات</button>
+            <button class="tab-btn" onclick="showTab('variables')">📦 المتغيرات</button>
+            <button class="tab-btn" onclick="showTab('conditions')">🔀 الشروط</button>
+            <button class="tab-btn" onclick="showTab('loops')">🔄 الحلقات</button>
+            <button class="tab-btn" onclick="showTab('functions')">⚙️ الدوال</button>
+            <button class="tab-btn" onclick="showTab('lists')">📋 القوائم</button>
+            <button class="tab-btn" onclick="showTab('oop')">🎯 OOP</button>
+            <button class="tab-btn" onclick="showTab('problems')">💡 مسائل محلولة</button>
+        </div>
+
+        <!-- ============= الأساسيات ============= -->
+        <div id="basics" class="content-section active">
+            <div class="lesson-card">
+                <h2 class="lesson-title">📝 الدرس 1: طباعة النصوص (Print)</h2>
+                <p class="lesson-desc">
+                    دالة print() هي أول صديق ليك في بايثون! بتستخدمها عشان تطبع أي حاجة على الشاشة - نصوص، أرقام، أو حتى رموز تعبيرية!
+                </p>
+
+                <!-- مثال 1 -->
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: طباعة رسالة بسيطة</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">print</span>(<span class="string">"مرحباً بك في عالم البرمجة! 👋"</span>)</div>
+                </div>
+                <div class="output">مرحباً بك في عالم البرمجة! 👋</div>
+
+                <!-- مثال 2 -->
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: طباعة عدة أسطر</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">print</span>(<span class="string">"السطر الأول"</span>)
+<span class="keyword">print</span>(<span class="string">"السطر الثاني"</span>)
+<span class="keyword">print</span>(<span class="string">"السطر الثالث"</span>)</div>
+                </div>
+                <div class="output">السطر الأول
+السطر الثاني
+السطر الثالث</div>
+
+                <!-- مثال 3 -->
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: طباعة أرقام</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">print</span>(<span class="number">100</span>)
+<span class="keyword">print</span>(<span class="number">3.14</span>)
+<span class="keyword">print</span>(<span class="number">2025</span>)</div>
+                </div>
+                <div class="output">100
+3.14
+2025</div>
+
+                <!-- مثال 4 -->
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: طباعة عدة عناصر في سطر واحد</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">print</span>(<span class="string">"اسمي"</span>, <span class="string">"أحمد"</span>, <span class="string">"وعمري"</span>, <span class="number">12</span>, <span class="string">"سنة"</span>)</div>
+                </div>
+                <div class="output">اسمي أحمد وعمري 12 سنة</div>
+
+                <!-- مثال 5 -->
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 5: رسم أشكال بسيطة</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">print</span>(<span class="string">"⭐ ⭐ ⭐ ⭐ ⭐"</span>)
+<span class="keyword">print</span>(<span class="string">"🎈 🎈 🎈"</span>)
+<span class="keyword">print</span>(<span class="string">"❤️  💙 💚"</span>)</div>
+                </div>
+                <div class="output">⭐ ⭐ ⭐ ⭐ ⭐
+🎈 🎈 🎈
+❤️  💙 💚</div>
+
+                <div class="btn-group">
+                    <button class="copy-btn" onclick="copyAllExamples(this)">📋 نسخ كل الأمثلة</button>
+                </div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - Print</h3>
+                    <div class="homework-item">1. اطبع اسمك وعمرك ومدينتك</div>
+                    <div class="homework-item">2. اطبع أسماء 5 أصدقاء لك، كل اسم في سطر</div>
+                    <div class="homework-item">3. ارسم مستطيل من النجوم ⭐ (5 نجوم × 3 أسطر)</div>
+                    <div class="homework-item">4. اطبع جدول بسيط بأسماء وأعمار 3 أشخاص</div>
+                    <div class="homework-item">5. اطبع قصة قصيرة من 5 أسطر عن يومك</div>
+                </div>
+            </div>
+
+            <div class="lesson-card">
+                <h2 class="lesson-title">➕ الدرس 2: العمليات الحسابية</h2>
+                <p class="lesson-desc">
+                    بايثون آلة حاسبة قوية جداً! تقدر تعمل كل العمليات الحسابية: جمع، طرح، ضرب، قسمة، وحتى القوى والجذور!
+                </p>
+
+                <!-- أمثلة العمليات الحسابية -->
+                <div class="example-grid">
+                    <div class="mini-example">
+                        <h4>📊 الباقي (Modulus %)</h4>
+                        <div class="code-block">
+                            <div class="code-example"><span class="keyword">print</span>(<span class="number">17</span> % <span class="number">5</span>)
+<span class="keyword">print</span>(<span class="number">20</span> % <span class="number">6</span>)
+<span class="keyword">print</span>(<span class="number">25</span> % <span class="number">4</span>)</div>
+                        </div>
+                        <div class="output">2
+2
+1</div>
+                    </div>
+
+                    <div class="mini-example">
+                        <h4>⚡ الأس (Power **)</h4>
+                        <div class="code-block">
+                            <div class="code-example"><span class="keyword">print</span>(<span class="number">2</span> ** <span class="number">3</span>)
+<span class="keyword">print</span>(<span class="number">5</span> ** <span class="number">2</span>)
+<span class="keyword">print</span>(<span class="number">10</span> ** <span class="number">3</span>)</div>
+                        </div>
+                        <div class="output">8
+25
+1000</div>
+                    </div>
+
+                    <div class="mini-example">
+                        <h4>🔢 عمليات مركبة</h4>
+                        <div class="code-block">
+                            <div class="code-example"><span class="keyword">print</span>(<span class="number">5</span> + <span class="number">3</span> * <span class="number">2</span>)
+<span class="keyword">print</span>((<span class="number">5</span> + <span class="number">3</span>) * <span class="number">2</span>)
+<span class="keyword">print</span>(<span class="number">10</span> / <span class="number">2</span> + <span class="number">3</span>)</div>
+                        </div>
+                        <div class="output">11
+16
+8.0</div>
+                    </div>
+                </div>
+
+                <div class="tips-box">
+                    <h4>💡 نصائح مهمة:</h4>
+                    <ul>
+                        <li>الضرب والقسمة لهم أولوية أعلى من الجمع والطرح</li>
+                        <li>استخدم الأقواس ( ) لتغيير ترتيب العمليات</li>
+                        <li>القسمة العادية / تعطي نتيجة عشرية</li>
+                        <li>القسمة الصحيحة // تعطي الجزء الصحيح فقط</li>
+                        <li>الباقي % يعطيك باقي القسمة</li>
+                    </ul>
+                </div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - العمليات الحسابية</h3>
+                    <div class="homework-item">1. احسب مجموع الأرقام: 15 + 27 + 33</div>
+                    <div class="homework-item">2. اطرح 45 من 100 ثم اضرب النتيجة في 2</div>
+                    <div class="homework-item">3. اقسم 144 على 12 واطبع النتيجة</div>
+                    <div class="homework-item">4. احسب 2 أس 10 (2 للقوة 10)</div>
+                    <div class="homework-item">5. احسب باقي قسمة 50 على 7</div>
+                    <div class="homework-item">6. احسب متوسط الأرقام: 80, 90, 85, 95 (المجموع ÷ 4)</div>
+                </div>
+            </div>
+
+            <div class="lesson-card">
+                <h2 class="lesson-title">💬 الدرس 3: التعليقات (Comments)</h2>
+                <p class="lesson-desc">
+                    التعليقات هي ملاحظات تكتبها لنفسك أو للآخرين. بايثون ما بينفذهاش، بس بتساعدك تفهم الكود بعدين!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: تعليق سطر واحد</span>
+                    </div>
+                    <div class="code-example"><span class="comment"># هذا تعليق - بايثون مش هينفذه</span>
+<span class="keyword">print</span>(<span class="string">"مرحباً!"</span>)  <span class="comment"># يمكن كتابة التعليق بعد الكود</span></div>
+                </div>
+                <div class="output">مرحباً!</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: تعليقات متعددة</span>
+                    </div>
+                    <div class="code-example"><span class="comment"># هذا برنامج لحساب مجموع رقمين</span>
+<span class="comment"># الرقم الأول: 10</span>
+<span class="comment"># الرقم الثاني: 20</span>
+<span class="keyword">print</span>(<span class="number">10</span> + <span class="number">20</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: تعليق كتلة نصية (Multiline)</span>
+                    </div>
+                    <div class="code-example"><span class="string">"""
+هذا تعليق طويل
+يمكن أن يكون على عدة أسطر
+ويستخدم ثلاث علامات اقتباس
+"""</span>
+<span class="keyword">print</span>(<span class="string">"البرنامج يعمل!"</span>)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============= المتغيرات ============= -->
+        <div id="variables" class="content-section">
+            <div class="lesson-card">
+                <h2 class="lesson-title">📦 الدرس 1: ما هي المتغيرات؟</h2>
+                <p class="lesson-desc">
+                    المتغير زي صندوق تحط فيه معلومة (رقم، نص، أي حاجة) وتديله اسم عشان تستخدمه بعدين. المتغير ممكن يتغير قيمته في أي وقت!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: متغيرات نصية</span>
+                    </div>
+                    <div class="code-example">name = <span class="string">"أحمد"</span>
+city = <span class="string">"القاهرة"</span>
+game = <span class="string">"ماينكرافت"</span>
+
+<span class="keyword">print</span>(<span class="string">"اسمي:"</span>, name)
+<span class="keyword">print</span>(<span class="string">"أنا من:"</span>, city)
+<span class="keyword">print</span>(<span class="string">"لعبتي المفضلة:"</span>, game)</div>
+                </div>
+                <div class="output">اسمي: أحمد
+أنا من: القاهرة
+لعبتي المفضلة: ماينكرافت</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: متغيرات أرقام</span>
+                    </div>
+                    <div class="code-example">age = <span class="number">12</span>
+height = <span class="number">150</span>
+score = <span class="number">95</span>
+
+<span class="keyword">print</span>(<span class="string">"العمر:"</span>, age)
+<span class="keyword">print</span>(<span class="string">"الطول:"</span>, height, <span class="string">"سم"</span>)
+<span class="keyword">print</span>(<span class="string">"الدرجة:"</span>, score)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: العمليات على المتغيرات</span>
+                    </div>
+                    <div class="code-example">price1 = <span class="number">50</span>
+price2 = <span class="number">30</span>
+price3 = <span class="number">20</span>
+
+total = price1 + price2 + price3
+<span class="keyword">print</span>(<span class="string">"المجموع الكلي:"</span>, total, <span class="string">"جنيه"</span>)</div>
+                </div>
+                <div class="output">المجموع الكلي: 100 جنيه</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: تغيير قيمة المتغير</span>
+                    </div>
+                    <div class="code-example">score = <span class="number">80</span>
+<span class="keyword">print</span>(<span class="string">"الدرجة القديمة:"</span>, score)
+
+score = <span class="number">95</span>  <span class="comment"># تغيير القيمة</span>
+<span class="keyword">print</span>(<span class="string">"الدرجة الجديدة:"</span>, score)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 5: متغيرات متعددة في سطر واحد</span>
+                    </div>
+                    <div class="code-example">x, y, z = <span class="number">10</span>, <span class="number">20</span>, <span class="number">30</span>
+<span class="keyword">print</span>(x, y, z)
+
+name, age, city = <span class="string">"سارة"</span>, <span class="number">11</span>, <span class="string">"الإسكندرية"</span>
+<span class="keyword">print</span>(name, age, city)</div>
+                </div>
+
+                <div class="tips-box">
+                    <h4>💡 قواعد تسمية المتغيرات:</h4>
+                    <ul>
+                        <li>لازم يبدأ بحرف أو _ (ما يبدأش برقم)</li>
+                        <li>يمكن يحتوي على حروف وأرقام و _</li>
+                        <li>ما فيهوش مسافات (استخدم _ بدلاً منها)</li>
+                        <li>بايثون حساس لحالة الأحرف (Name ≠ name)</li>
+                        <li>اختر أسماء واضحة ومعبرة (age أفضل من x)</li>
+                    </ul>
+                </div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - المتغيرات</h3>
+                    <div class="homework-item">1. اعمل 3 متغيرات: اسمك، عمرك، مدينتك - واطبعهم</div>
+                    <div class="homework-item">2. اعمل متغيرين لسعرين واجمعهم واطبع المجموع</div>
+                    <div class="homework-item">3. اعمل متغير درجتك في 3 مواد واحسب المتوسط</div>
+                    <div class="homework-item">4. اعمل متغير عمرك واطبع عمرك بعد 10 سنين</div>
+                    <div class="homework-item">5. غير قيمة متغير مرتين واطبعه بعد كل تغيير</div>
+                </div>
+            </div>
+
+            <div class="lesson-card">
+                <h2 class="lesson-title">🎨 الدرس 2: أنواع البيانات (Data Types)</h2>
+                <p class="lesson-desc">
+                    في بايثون، كل بيانة ليها نوع معين. النوع بيحدد إيه اللي تقدر تعمله بالبيانة دي!
+                </p>
+
+                <div class="example-grid">
+                    <div class="mini-example">
+                        <h4>📝 String (نص)</h4>
+                        <div class="code-block">
+                            <div class="code-example">name = <span class="string">"أحمد"</span>
+message = <span class="string">"مرحباً"</span>
+<span class="keyword">print</span>(<span class="function">type</span>(name))</div>
+                        </div>
+                        <div class="output">&lt;class 'str'&gt;</div>
+                    </div>
+
+                    <div class="mini-example">
+                        <h4>🔢 Integer (رقم صحيح)</h4>
+                        <div class="code-block">
+                            <div class="code-example">age = <span class="number">15</span>
+year = <span class="number">2025</span>
+<span class="keyword">print</span>(<span class="function">type</span>(age))</div>
+                        </div>
+                        <div class="output">&lt;class 'int'&gt;</div>
+                    </div>
+
+                    <div class="mini-example">
+                        <h4>💰 Float (رقم عشري)</h4>
+                        <div class="code-block">
+                            <div class="code-example">price = <span class="number">99.99</span>
+height = <span class="number">1.75</span>
+<span class="keyword">print</span>(<span class="function">type</span>(price))</div>
+                        </div>
+                        <div class="output">&lt;class 'float'&gt;</div>
+                    </div>
+
+                    <div class="mini-example">
+                        <h4>✅ Boolean (صح/خطأ)</h4>
+                        <div class="code-block">
+                            <div class="code-example">is_student = <span class="keyword">True</span>
+has_car = <span class="keyword">False</span>
+<span class="keyword">print</span>(<span class="function">type</span>(is_student))</div>
+                        </div>
+                        <div class="output">&lt;class 'bool'&gt;</div>
+                    </div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">تحويل بين الأنواع (Type Conversion)</span>
+                    </div>
+                    <div class="code-example"><span class="comment"># تحويل نص لرقم</span>
+age_str = <span class="string">"15"</span>
+age_int = <span class="function">int</span>(age_str)
+<span class="keyword">print</span>(age_int + <span class="number">5</span>)  <span class="comment"># النتيجة: 20</span>
+
+<span class="comment"># تحويل رقم لنص</span>
+score = <span class="number">95</span>
+score_str = <span class="function">str</span>(score)
+<span class="keyword">print</span>(<span class="string">"درجتك: "</span> + score_str)
+
+<span class="comment"># تحويل لعشري</span>
+num = <span class="number">10</span>
+num_float = <span class="function">float</span>(num)
+<span class="keyword">print</span>(num_float)  <span class="comment"># النتيجة: 10.0</span></div>
+                </div>
+            </div>
+
+            <div class="lesson-card">
+                <h2 class="lesson-title">⌨️ الدرس 3: إدخال البيانات (Input)</h2>
+                <p class="lesson-desc">
+                    دالة input() بتخلي المستخدم يدخل بيانات! البرنامج بيستنى المستخدم يكتب حاجة ويضغط Enter.
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: إدخال الاسم</span>
+                    </div>
+                    <div class="code-example">name = <span class="function">input</span>(<span class="string">"ما اسمك؟ "</span>)
+<span class="keyword">print</span>(<span class="string">"مرحباً"</span>, name, <span class="string">"! 👋"</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: إدخال رقم</span>
+                    </div>
+                    <div class="code-example">age = <span class="function">input</span>(<span class="string">"كم عمرك؟ "</span>)
+age = <span class="function">int</span>(age)  <span class="comment"># تحويل النص لرقم</span>
+<span class="keyword">print</span>(<span class="string">"بعد 10 سنين ستكون عمرك:"</span>, age + <span class="number">10</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: حاسبة بسيطة</span>
+                    </div>
+                    <div class="code-example">num1 = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"أدخل الرقم الأول: "</span>))
+num2 = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"أدخل الرقم الثاني: "</span>))
+
+<span class="keyword">print</span>(<span class="string">"المجموع:"</span>, num1 + num2)
+<span class="keyword">print</span>(<span class="string">"الفرق:"</span>, num1 - num2)
+<span class="keyword">print</span>(<span class="string">"الضرب:"</span>, num1 * num2)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: برنامج كامل</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">print</span>(<span class="string">"=== برنامج معلوماتي ==="</span>)
+
+name = <span class="function">input</span>(<span class="string">"الاسم: "</span>)
+age = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"العمر: "</span>))
+city = <span class="function">input</span>(<span class="string">"المدينة: "</span>)
+hobby = <span class="function">input</span>(<span class="string">"الهواية: "</span>)
+
+<span class="keyword">print</span>(<span class="string">"
+📋 ملخص معلوماتك:"</span>)
+<span class="keyword">print</span>(<span class="string">f"الاسم: {name}"</span>)
+<span class="keyword">print</span>(<span class="string">f"العمر: {age} سنة"</span>)
+<span class="keyword">print</span>(<span class="string">f"المدينة: {city}"</span>)
+<span class="keyword">print</span>(<span class="string">f"الهواية: {hobby}"</span>)</div>
+                </div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - Input</h3>
+                    <div class="homework-item">1. اعمل برنامج يسأل عن اسمك وعمرك ويطبعهم</div>
+                    <div class="homework-item">2. اعمل حاسبة تجمع 3 أرقام يدخلها المستخدم</div>
+                    <div class="homework-item">3. اسأل عن سعر 3 منتجات واحسب المجموع</div>
+                    <div class="homework-item">4. اعمل برنامج يسأل عن طول وعرض مستطيل ويحسب المساحة</div>
+                    <div class="homework-item">5. اسأل المستخدم عن عمره واطبع السنة التي ولد فيها</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============= الشروط ============= -->
+        <div id="conditions" class="content-section">
+            <div class="lesson-card">
+                <h2 class="lesson-title">🔀 الدرس 1: if و else</h2>
+                <p class="lesson-desc">
+                    الشروط تخلي البرنامج ياخد قرارات! لو الشرط صح، ينفذ كود معين. لو الشرط غلط، ينفذ كود تاني.
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: شرط بسيط</span>
+                    </div>
+                    <div class="code-example">age = <span class="number">15</span>
+
+<span class="keyword">if</span> age >= <span class="number">18</span>:
+    <span class="keyword">print</span>(<span class="string">"أنت بالغ 🧔"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="string">"أنت قاصر 👦"</span>)</div>
+                </div>
+                <div class="output">أنت قاصر 👦</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: فحص الدرجة</span>
+                    </div>
+                    <div class="code-example">score = <span class="number">85</span>
+
+<span class="keyword">if</span> score >= <span class="number">50</span>:
+    <span class="keyword">print</span>(<span class="string">"نجحت! 🎉"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="string">"رسبت 😔"</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: فحص رقم زوجي أم فردي</span>
+                    </div>
+                    <div class="code-example">number = <span class="number">7</span>
+
+<span class="keyword">if</span> number % <span class="number">2</span> == <span class="number">0</span>:
+    <span class="keyword">print</span>(number, <span class="string">"رقم زوجي"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(number, <span class="string">"رقم فردي"</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: مقارنة رقمين</span>
+                    </div>
+                    <div class="code-example">a = <span class="number">10</span>
+b = <span class="number">20</span>
+
+<span class="keyword">if</span> a > b:
+    <span class="keyword">print</span>(a, <span class="string">"أكبر من"</span>, b)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(b, <span class="string">"أكبر من أو يساوي"</span>, a)</div>
+                </div>
+
+                <div class="tips-box">
+                    <h4>🔍 عوامل المقارنة:</h4>
+                    <ul>
+                        <li>== يساوي</li>
+                        <li>!= لا يساوي</li>
+                        <li>> أكبر من</li>
+                        <li>< أصغر من</li>
+                        <li>>= أكبر من أو يساوي</li>
+                        <li><= أصغر من أو يساوي</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="lesson-card">
+                <h2 class="lesson-title">🎯 الدرس 2: elif - شروط متعددة</h2>
+                <p class="lesson-desc">
+                    elif اختصار لـ else if. تستخدمها لما يكون عندك أكتر من شرط تفحصه!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: تقييم الدرجات</span>
+                    </div>
+                    <div class="code-example">score = <span class="number">85</span>
+
+<span class="keyword">if</span> score >= <span class="number">90</span>:
+    <span class="keyword">print</span>(<span class="string">"ممتاز! 🌟"</span>)
+    grade = <span class="string">"A"</span>
+<span class="keyword">elif</span> score >= <span class="number">80</span>:
+    <span class="keyword">print</span>(<span class="string">"جيد جداً! 👍"</span>)
+    grade = <span class="string">"B"</span>
+<span class="keyword">elif</span> score >= <span class="number">70</span>:
+    <span class="keyword">print</span>(<span class="string">"جيد! ✅"</span>)
+    grade = <span class="string">"C"</span>
+<span class="keyword">elif</span> score >= <span class="number">60</span>:
+    <span class="keyword">print</span>(<span class="string">"مقبول 😐"</span>)
+    grade = <span class="string">"D"</span>
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="string">"راسب! حاول مرة أخرى 💪"</span>)
+    grade = <span class="string">"F"</span>
+
+<span class="keyword">print</span>(<span class="string">"تقديرك:"</span>, grade)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: فحص الفئة العمرية</span>
+                    </div>
+                    <div class="code-example">age = <span class="number">14</span>
+
+<span class="keyword">if</span> age < <span class="number">13</span>:
+    <span class="keyword">print</span>(<span class="string">"أنت طفل 👶"</span>)
+<span class="keyword">elif</span> age < <span class="number">18</span>:
+    <span class="keyword">print</span>(<span class="string">"أنت مراهق 🧑"</span>)
+<span class="keyword">elif</span> age < <span class="number">60</span>:
+    <span class="keyword">print</span>(<span class="string">"أنت بالغ 🧔"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="string">"أنت كبير السن 👴"</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: فحص حالة الطقس</span>
+                    </div>
+                    <div class="code-example">temp = <span class="number">25</span>
+
+<span class="keyword">if</span> temp > <span class="number">35</span>:
+    <span class="keyword">print</span>(<span class="string">"الجو حار جداً! 🔥"</span>)
+<span class="keyword">elif</span> temp > <span class="number">25</span>:
+    <span class="keyword">print</span>(<span class="string">"الجو دافئ ☀️"</span>)
+<span class="keyword">elif</span> temp > <span class="number">15</span>:
+    <span class="keyword">print</span>(<span class="string">"الجو معتدل 🌤️"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="string">"الجو بارد ❄️"</span>)</div>
+                </div>
+                <div class="output">الجو معتدل 🌤️</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: فحص كلمة المرور</span>
+                    </div>
+                    <div class="code-example">password = <span class="string">"Python123"</span>
+
+<span class="keyword">if</span> <span class="function">len</span>(password) >= <span class="number">8</span>:
+    <span class="keyword">print</span>(<span class="string">"كلمة المرور قوية! 🔒"</span>)
+<span class="keyword">elif</span> <span class="function">len</span>(password) >= <span class="number">5</span>:
+    <span class="keyword">print</span>(<span class="string">"كلمة المرور متوسطة ⚠️"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="string">"كلمة المرور ضعيفة! ❌"</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 5: شروط متداخلة (Nested Conditions)</span>
+                    </div>
+                    <div class="code-example">age = <span class="number">16</span>
+has_license = <span class="keyword">True</span>
+
+<span class="keyword">if</span> age >= <span class="number">18</span>:
+    <span class="keyword">if</span> has_license:
+        <span class="keyword">print</span>(<span class="string">"يمكنك القيادة! 🚗"</span>)
+    <span class="keyword">else</span>:
+        <span class="keyword">print</span>(<span class="string">"تحتاج رخصة قيادة! 📜"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="string">"عذراً، يجب أن تكون 18+ للقيادة! 🚫"</span>)</div>
+                </div>
+
+                <div class="tips-box">
+                    <h4>💡 نصائح مهمة للشروط:</h4>
+                    <ul>
+                        <li>استخدم elif للشروط المتعددة المتتالية</li>
+                        <li>else دائماً في النهاية وتنفذ لو كل الشروط غلط</li>
+                        <li>يمكنك تداخل الشروط (if داخل if)</li>
+                        <li>استخدم and و or لربط شروط متعددة</li>
+                        <li>المسافات (indentation) مهمة جداً في بايثون!</li>
+                    </ul>
+                </div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - الشروط</h3>
+                    <div class="homework-item">1. اعمل برنامج يفحص إذا كان الرقم موجب أم سالب أم صفر</div>
+                    <div class="homework-item">2. اعمل برنامج يحدد الفصل حسب الشهر (1-3: شتاء، 4-6: ربيع، إلخ)</div>
+                    <div class="homework-item">3. اعمل برنامج يفحص إذا كان الرقم بين 1 و 100</div>
+                    <div class="homework-item">4. اعمل برنامج يفحص إذا كان الاسم يبدأ بحرف معين</div>
+                    <div class="homework-item">5. اعمل برنامج يحدد نوع المثلث حسب الأضلاع (متساوي الأضلاع، متساوي الساقين، مختلف)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============= الحلقات ============= -->
+        <div id="loops" class="content-section">
+            <div class="lesson-card">
+                <h2 class="lesson-title">🔄 الدرس 1: حلقة for</h2>
+                <p class="lesson-desc">
+                    حلقة for بتكرر كود معين عدد مرات معين أو لكل عنصر في قائمة. زي لما تقول "كرر هذا 10 مرات"!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: طباعة أرقام من 1 إلى 5</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">1</span>, <span class="number">6</span>):
+    <span class="keyword">print</span>(i)</div>
+                </div>
+                <div class="output">1
+2
+3
+4
+5</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: طباعة نجوم</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">5</span>):
+    <span class="keyword">print</span>(<span class="string">"⭐"</span>)</div>
+                </div>
+                <div class="output">⭐
+⭐
+⭐
+⭐
+⭐</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: جدول الضرب</span>
+                    </div>
+                    <div class="code-example">number = <span class="number">5</span>
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">1</span>, <span class="number">11</span>):
+    result = number * i
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{number} × {i} = {result}"</span>)</div>
+                </div>
+                <div class="output">5 × 1 = 5
+5 × 2 = 10
+5 × 3 = 15
+5 × 4 = 20
+5 × 5 = 25
+5 × 6 = 30
+5 × 7 = 35
+5 × 8 = 40
+5 × 9 = 45
+5 × 10 = 50</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: رسم مثلث</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">1</span>, <span class="number">6</span>):
+    stars = <span class="string">"*"</span> * i
+    <span class="keyword">print</span>(stars)</div>
+                </div>
+                <div class="output">*
+**
+***
+****
+*****</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 5: جمع أرقام من 1 إلى 100</span>
+                    </div>
+                    <div class="code-example">total = <span class="number">0</span>
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">1</span>, <span class="number">101</span>):
+    total += i
+<span class="keyword">print</span>(<span class="string">f"المجموع من 1 إلى 100 = {total}"</span>)</div>
+                </div>
+                <div class="output">المجموع من 1 إلى 100 = 5050</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 6: range مع خطوات</span>
+                    </div>
+                    <div class="code-example"><span class="comment"># طباعة الأرقام الزوجية من 0 إلى 10</span>
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">0</span>, <span class="number">11</span>, <span class="number">2</span>):
+    <span class="keyword">print</span>(i)</div>
+                </div>
+                <div class="output">0
+2
+4
+6
+8
+10</div>
+
+                <div class="tips-box">
+                    <h4>💡 معلومات عن range():</h4>
+                    <ul>
+                        <li>range(5) = 0, 1, 2, 3, 4 (من 0 إلى 4)</li>
+                        <li>range(1, 6) = 1, 2, 3, 4, 5 (من 1 إلى 5)</li>
+                        <li>range(0, 10, 2) = 0, 2, 4, 6, 8 (من 0 إلى 9 بخطوة 2)</li>
+                        <li>range(10, 0, -1) = 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 (عد تنازلي)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="lesson-card">
+                <h2 class="lesson-title">🔄 الدرس 2: حلقة while</h2>
+                <p class="lesson-desc">
+                    حلقة while بتكرر الكود طالما الشرط صحيح. زي لما تقول "استمر كرر هذا لحد ما الشرط يبقى غلط"!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: عد من 1 إلى 5</span>
+                    </div>
+                    <div class="code-example">count = <span class="number">1</span>
+<span class="keyword">while</span> count <= <span class="number">5</span>:
+    <span class="keyword">print</span>(count)
+    count += <span class="number">1</span>  <span class="comment"># زي count = count + 1</span></div>
+                </div>
+                <div class="output">1
+2
+3
+4
+5</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: عداد تنازلي</span>
+                    </div>
+                    <div class="code-example">countdown = <span class="number">5</span>
+<span class="keyword">while</span> countdown > <span class="number">0</span>:
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{countdown}..."</span>)
+    countdown -= <span class="number">1</span>
+<span class="keyword">print</span>(<span class="string">"انطلق! 🚀"</span>)</div>
+                </div>
+                <div class="output">5...
+4...
+3...
+2...
+1...
+انطلق! 🚀</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: برنامج إدخال حتى "خروج"</span>
+                    </div>
+                    <div class="code-example">message = <span class="string">""</span>
+<span class="keyword">while</span> message != <span class="string">"خروج"</span>:
+    message = <span class="function">input</span>(<span class="string">"اكتب رسالة (أو 'خروج' للإنهاء): "</span>)
+    <span class="keyword">if</span> message != <span class="string">"خروج"</span>:
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"رسالتك: {message}"</span>)
+<span class="keyword">print</span>(<span class="string">"انتهى البرنامج!"</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: حساب الأرقام حتى المجموع > 100</span>
+                    </div>
+                    <div class="code-example">total = <span class="number">0</span>
+number = <span class="number">1</span>
+
+<span class="keyword">while</span> total <= <span class="number">100</span>:
+    total += number
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"أضفت {number}، المجموع الآن: {total}"</span>)
+    number += <span class="number">1</span>
+<span class="keyword">print</span>(<span class="function">f</span><span class="string">"المجموع النهائي: {total}"</span>)</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 5: break و continue</span>
+                    </div>
+                    <div class="code-example"><span class="comment"># break: يوقف الحلقة فوراً</span>
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">1</span>, <span class="number">11</span>):
+    <span class="keyword">if</span> i == <span class="number">5</span>:
+        <span class="keyword">break</span>  <span class="comment"># توقف عند 5</span>
+    <span class="keyword">print</span>(i)
+
+<span class="keyword">print</span>(<span class="string">"\n--- استخدام continue ---"</span>)
+<span class="comment"># continue: يتخطى التكرار الحالي</span>
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">1</span>, <span class="number">11</span>):
+    <span class="keyword">if</span> i % <span class="number">2</span> == <span class="number">0</span>:
+        <span class="keyword">continue</span>  <span class="comment"># تخطي الأرقام الزوجية</span>
+    <span class="keyword">print</span>(i)  <span class="comment"># يطبع الأرقام الفردية فقط</span></div>
+                </div>
+                <div class="output">1
+2
+3
+4
+
+--- استخدام continue ---
+1
+3
+5
+7
+9</div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - الحلقات</h3>
+                    <div class="homework-item">1. اطبع جدول الضرب للرقم 7 من 1 إلى 12</div>
+                    <div class="homework-item">2. اطبع الأرقام الفردية من 1 إلى 20</div>
+                    <div class="homework-item">3. احسب مجموع الأرقام من 1 إلى 50</div>
+                    <div class="homework-item">4. ارسم مربع من النجوم (5×5)</div>
+                    <div class="homework-item">5. اعمل برنامج يطبع "أحب البرمجة" 10 مرات</div>
+                    <div class="homework-item">6. اعمل عداد تنازلي من 10 إلى 1 ثم "سنة جديدة سعيدة!"</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============= الدوال ============= -->
+        <div id="functions" class="content-section">
+            <div class="lesson-card">
+                <h2 class="lesson-title">⚙️ الدرس 1: تعريف الدوال</h2>
+                <p class="lesson-desc">
+                    الدالة هي كود معين بتكتبه مرة واحدة وتستخدمه أكتر من مرة. زي آلة معينة بتعمل حاجة معينة!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: دالة بسيطة</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">def</span> <span class="function">greet</span>():
+    <span class="keyword">print</span>(<span class="string">"مرحباً! 👋"</span>)
+    <span class="keyword">print</span>(<span class="string">"أهلاً بك في بايثون!"</span>)
+
+<span class="comment"># استدعاء الدالة</span>
+<span class="function">greet</span>()
+<span class="function">greet</span>()</div>
+                </div>
+                <div class="output">مرحباً! 👋
+أهلاً بك في بايثون!
+مرحباً! 👋
+أهلاً بك في بايثون!</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: دالة مع معاملات (Parameters)</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">def</span> <span class="function">greet_person</span>(name):
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"مرحباً {name}! 👋"</span>)
+
+<span class="function">greet_person</span>(<span class="string">"أحمد"</span>)
+<span class="function">greet_person</span>(<span class="string">"سارة"</span>)
+<span class="function">greet_person</span>(<span class="string">"محمد"</span>)</div>
+                </div>
+                <div class="output">مرحباً أحمد! 👋
+مرحباً سارة! 👋
+مرحباً محمد! 👋</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: دالة تجمع رقمين</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">def</span> <span class="function">add_numbers</span>(a, b):
+    result = a + b
+    <span class="keyword">return</span> result
+
+sum1 = <span class="function">add_numbers</span>(<span class="number">5</span>, <span class="number">3</span>)
+sum2 = <span class="function">add_numbers</span>(<span class="number">10</span>, <span class="number">20</span>)
+<span class="keyword">print</span>(<span class="string">f"المجموع الأول: {sum1}"</span>)
+<span class="keyword">print</span>(<span class="string">f"المجموع الثاني: {sum2}"</span>)</div>
+                </div>
+                <div class="output">المجموع الأول: 8
+المجموع الثاني: 30</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: دالة تحسب المساحة</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">def</span> <span class="function">calculate_area</span>(length, width):
+    area = length * width
+    <span class="keyword">return</span> area
+
+<span class="comment"># مساحة مستطيل 5×3</span>
+area1 = <span class="function">calculate_area</span>(<span class="number">5</span>, <span class="number">3</span>)
+<span class="keyword">print</span>(<span class="string">f"مساحة المستطيل: {area1}"</span>)
+
+<span class="comment"># مساحة مربع 4×4</span>
+area2 = <span class="function">calculate_area</span>(<span class="number">4</span>, <span class="number">4</span>)
+<span class="keyword">print</span>(<span class="string">f"مساحة المربع: {area2}"</span>)</div>
+                </div>
+                <div class="output">مساحة المستطيل: 15
+مساحة المربع: 16</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 5: دالة بمعاملات افتراضية</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">def</span> <span class="function">power</span>(base, exponent=<span class="number">2</span>):
+    <span class="comment"># إذا لم تحدد الأس، يستخدم 2 (تربيع)</span>
+    <span class="keyword">return</span> base ** exponent
+
+<span class="keyword">print</span>(<span class="function">power</span>(<span class="number">5</span>))      <span class="comment"># 5² = 25</span>
+<span class="keyword">print</span>(<span class="function">power</span>(<span class="number">5</span>, <span class="number">3</span>))   <span class="comment"># 5³ = 125</span>
+<span class="keyword">print</span>(<span class="function">power</span>(<span class="number">2</span>, <span class="number">10</span>))  <span class="comment"># 2¹⁰ = 1024</span></div>
+                </div>
+                <div class="output">25
+125
+1024</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 6: دالة بمعاملات متعددة</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">def</span> <span class="function">student_info</span>(name, age, grade, city=<span class="string">"غير محدد"</span>):
+    info = <span class="function">f</span><span class="string">"""
+    📋 معلومات الطالب:
+    الاسم: {name}
+    العمر: {age}
+    الصف: {grade}
+    المدينة: {city}
+    """</span>
+    <span class="keyword">return</span> info
+
+info1 = <span class="function">student_info</span>(<span class="string">"أحمد"</span>, <span class="number">12</span>, <span class="string">"السادس"</span>)
+<span class="keyword">print</span>(info1)
+
+info2 = <span class="function">student_info</span>(<span class="string">"سارة"</span>, <span class="number">11</span>, <span class="string">"الخامس"</span>, <span class="string">"القاهرة"</span>)
+<span class="keyword">print</span>(info2)</div>
+                </div>
+
+                <div class="tips-box">
+                    <h4>💡 مصطلحات مهمة:</h4>
+                    <ul>
+                        <li><strong>def</strong>: كلمة مفتاحية لتعريف دالة</li>
+                        <li><strong>Parameter</strong>: المتغير في تعريف الدالة (مثل name في greet_person(name))</li>
+                        <li><strong>Argument</strong>: القيمة اللي بتمررها للدالة (مثل "أحمد" في greet_person("أحمد"))</li>
+                        <li><strong>return</strong>: ترجع قيمة من الدالة</li>
+                        <li><strong>Default Parameter</strong>: قيمة افتراضية للمعامل (مثل city="غير محدد")</li>
+                    </ul>
+                </div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - الدوال</h3>
+                    <div class="homework-item">1. اعمل دالة تحسب محيط دائرة (2 × π × r)</div>
+                    <div class="homework-item">2. اعمل دالة تحسب متوسط 3 أرقام</div>
+                    <div class="homework-item">3. اعمل دالة تطبع جدول ضرب لرقم معين</div>
+                    <div class="homework-item">4. اعمل دالة تفحص إذا كان الرقم زوجي أم فردي</div>
+                    <div class="homework-item">5. اعمل دالة تحول درجة الحرارة من فهرنهايت لسيليزيوس</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============= القوائم ============= -->
+        <div id="lists" class="content-section">
+            <div class="lesson-card">
+                <h2 class="lesson-title">📋 الدرس 1: القوائم الأساسية</h2>
+                <p class="lesson-desc">
+                    القائمة (List) هي مجموعة من العناصر مرتبة. زي قائمة المشتريات أو قائمة الأصدقاء!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: قائمة بسيطة</span>
+                    </div>
+                    <div class="code-example">fruits = [<span class="string">"تفاح"</span>, <span class="string">"موز"</span>, <span class="string">"برتقال"</span>]
+<span class="keyword">print</span>(fruits)</div>
+                </div>
+                <div class="output">['تفاح', 'موز', 'برتقال']</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: الوصول للعناصر</span>
+                    </div>
+                    <div class="code-example">numbers = [<span class="number">10</span>, <span class="number">20</span>, <span class="number">30</span>, <span class="number">40</span>, <span class="number">50</span>]
+
+<span class="keyword">print</span>(numbers[<span class="number">0</span>])  <span class="comment"># العنصر الأول (الترتيب يبدأ من 0)</span>
+<span class="keyword">print</span>(numbers[<span class="number">2</span>])  <span class="comment"># العنصر الثالث</span>
+<span class="keyword">print</span>(numbers[-<span class="number">1</span>])  <span class="comment"># العنصر الأخير</span>
+<span class="keyword">print</span>(numbers[-<span class="number">2</span>])  <span class="comment"># العنصر قبل الأخير</span></div>
+                </div>
+                <div class="output">10
+30
+50
+40</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: إضافة عناصر</span>
+                    </div>
+                    <div class="code-example">games = [<span class="string">"ماينكرافت"</span>, <span class="string">"فورتنايت"</span>]
+
+<span class="comment"># إضافة عنصر واحد</span>
+games.<span class="function">append</span>(<span class="string">"روبلوكس"</span>)
+<span class="keyword">print</span>(games)
+
+<span class="comment"># إضافة عدة عناصر</span>
+games.<span class="function">extend</span>([<span class="string">"ببجي"</span>, <span class="string">"فيفا"</span>])
+<span class="keyword">print</span>(games)
+
+<span class="comment"># إدراج عنصر في موضع معين</span>
+games.<span class="function">insert</span>(<span class="number">1</span>, <span class="string">"ببجي موبايل"</span>)
+<span class="keyword">print</span>(games)</div>
+                </div>
+                <div class="output">['ماينكرافت', 'فورتنايت', 'روبلوكس']
+['ماينكرافت', 'فورتنايت', 'روبلوكس', 'ببجي', 'فيفا']
+['ماينكرافت', 'ببجي موبايل', 'فورتنايت', 'روبلوكس', 'ببجي', 'فيفا']</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 4: حذف عناصر</span>
+                    </div>
+                    <div class="code-example">colors = [<span class="string">"أحمر"</span>, <span class="string">"أزرق"</span>, <span class="string">"أخضر"</span>, <span class="string">"أصفر"</span>]
+
+<span class="comment"># حذف بالاسم</span>
+colors.<span class="function">remove</span>(<span class="string">"أزرق"</span>)
+<span class="keyword">print</span>(colors)
+
+<span class="comment"># حذف بالموقع</span>
+<span class="keyword">del</span> colors[<span class="number">0</span>]
+<span class="keyword">print</span>(colors)
+
+<span class="comment"># حذف آخر عنصر وإرجاعه</span>
+last = colors.<span class="function">pop</span>()
+<span class="keyword">print</span>(<span class="string">f"حذفت: {last}"</span>)
+<span class="keyword">print</span>(colors)</div>
+                </div>
+                <div class="output">['أحمر', 'أخضر', 'أصفر']
+['أخضر', 'أصفر']
+حذفت: أصفر
+['أخضر']</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 5: التكرار على القوائم</span>
+                    </div>
+                    <div class="code-example">students = [<span class="string">"أحمد"</span>, <span class="string">"سارة"</span>, <span class="string">"محمد"</span>, <span class="string">"فاطمة"</span>]
+
+<span class="comment"># طريقة 1: التكرار المباشر</span>
+<span class="keyword">for</span> student <span class="keyword">in</span> students:
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"مرحباً {student}! 👋"</span>)
+
+<span class="keyword">print</span>(<span class="string">"\n--- طريقة 2: مع الفهرس ---"</span>)
+<span class="comment"># طريقة 2: مع الفهرس</span>
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="function">len</span>(students)):
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{i+1}. {students[i]}"</span>)</div>
+                </div>
+                <div class="output">مرحباً أحمد! 👋
+مرحباً سارة! 👋
+مرحباً محمد! 👋
+مرحباً فاطمة! 👋
+
+--- طريقة 2: مع الفهرس ---
+1. أحمد
+2. سارة
+3. محمد
+4. فاطمة</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 6: دوال مفيدة للقوائم</span>
+                    </div>
+                    <div class="code-example">scores = [<span class="number">85</span>, <span class="number">92</span>, <span class="number">78</span>, <span class="number">96</span>, <span class="number">88</span>]
+
+<span class="keyword">print</span>(<span class="string">f"عدد الدرجات: {len(scores)}"</span>)
+<span class="keyword">print</span>(<span class="string">f"أعلى درجة: {max(scores)}"</span>)
+<span class="keyword">print</span>(<span class="string">f"أقل درجة: {min(scores)}"</span>)
+<span class="keyword">print</span>(<span class="string">f"المجموع: {sum(scores)}"</span>)
+<span class="keyword">print</span>(<span class="string">f"المتوسط: {sum(scores) / len(scores)}"</span>)
+
+<span class="comment"># ترتيب القائمة</span>
+scores.<span class="function">sort</span>()  <span class="comment"># ترتيب تصاعدي</span>
+<span class="keyword">print</span>(<span class="string">f"بعد الترتيب: {scores}"</span>)
+
+scores.<span class="function">sort</span>(reverse=<span class="keyword">True</span>)  <span class="comment"># ترتيب تنازلي</span>
+<span class="keyword">print</span>(<span class="string">f"ترتيب تنازلي: {scores}"</span>)</div>
+                </div>
+                <div class="output">عدد الدرجات: 5
+أعلى درجة: 96
+أقل درجة: 78
+المجموع: 439
+المتوسط: 87.8
+بعد الترتيب: [78, 85, 88, 92, 96]
+ترتيب تنازلي: [96, 92, 88, 85, 78]</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 7: قوائم متداخلة (Nested Lists)</span>
+                    </div>
+                    <div class="code-example">matrix = [
+    [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>],
+    [<span class="number">4</span>, <span class="number">5</span>, <span class="number">6</span>],
+    [<span class="number">7</span>, <span class="number">8</span>, <span class="number">9</span>]
+]
+
+<span class="keyword">print</span>(matrix[<span class="number">0</span>])      <span class="comment"># الصف الأول</span>
+<span class="keyword">print</span>(matrix[<span class="number">1</span>][<span class="number">2</span>])  <span class="comment"># العنصر في الصف الثاني، العمود الثالث</span>
+
+<span class="comment"># طباعة المصفوفة</span>
+<span class="keyword">for</span> row <span class="keyword">in</span> matrix:
+    <span class="keyword">print</span>(row)</div>
+                </div>
+                <div class="output">[1, 2, 3]
+6
+[1, 2, 3]
+[4, 5, 6]
+[7, 8, 9]</div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - القوائم</h3>
+                    <div class="homework-item">1. اعمل قائمة بأسماء 5 أصدقاء واطبعهم</div>
+                    <div class="homework-item">2. اعمل قائمة بأرقام وابحث عن أكبر وأصغر رقم</div>
+                    <div class="homework-item">3. اعمل قائمة واطبع العناصر بالترتيب العكسي</div>
+                    <div class="homework-item">4. اعمل قائمة بأعمار 5 أشخاص واحسب المتوسط</div>
+                    <div class="homework-item">5. اعمل قائمة بأسماء فواكه وأضف 3 فواكه جديدة</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============= OOP ============= -->
+        <div id="oop" class="content-section">
+            <div class="lesson-card">
+                <h2 class="lesson-title">🎯 الدرس 1: البرمجة الكائنية (OOP) - الأساسيات</h2>
+                <p class="lesson-desc">
+                    البرمجة الكائنية (Object-Oriented Programming) هي طريقة لتنظيم الكود. الكائن (Object) هو مثل شيء حقيقي له خصائص (Properties) وأفعال (Methods)!
+                </p>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 1: كلاس بسيط - كلاس القطة</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">class</span> <span class="function">Cat</span>:
+    <span class="comment"># دالة خاصة لإنشاء كائن جديد (Constructor)</span>
+    <span class="keyword">def</span> <span class="function">__init__</span>(<span class="keyword">self</span>, name, color):
+        <span class="keyword">self</span>.name = name
+        <span class="keyword">self</span>.color = color
+    
+    <span class="comment"># دالة (Method) للقطة</span>
+    <span class="keyword">def</span> <span class="function">meow</span>(<span class="keyword">self</span>):
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{self.name} يقول: مياو! 🐱"</span>)
+    
+    <span class="keyword">def</span> <span class="function">info</span>(<span class="keyword">self</span>):
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"الاسم: {self.name}, اللون: {self.color}"</span>)
+
+<span class="comment"># إنشاء كائنات (Objects)</span>
+cat1 = <span class="function">Cat</span>(<span class="string">"ميمي"</span>, <span class="string">"أبيض"</span>)
+cat2 = <span class="function">Cat</span>(<span class="string">"شيري"</span>, <span class="string">"برتقالي"</span>)
+
+cat1.<span class="function">info</span>()
+cat1.<span class="function">meow</span>()
+
+cat2.<span class="function">info</span>()
+cat2.<span class="function">meow</span>()</div>
+                </div>
+                <div class="output">الاسم: ميمي, اللون: أبيض
+ميمي يقول: مياو! 🐱
+الاسم: شيري, اللون: برتقالي
+شيري يقول: مياو! 🐱</div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 2: كلاس الطالب</span>
+                    </div>
+                    <div class="code-example"><span class="keyword">class</span> <span class="function">Student</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(<span class="keyword">self</span>, name, age, grade):
+        <span class="keyword">self</span>.name = name
+        <span class="keyword">self</span>.age = age
+        <span class="keyword">self</span>.grade = grade
+        <span class="keyword">self</span>.scores = []  <span class="comment"># قائمة فارغة للدرجات</span>
+    
+    <span class="keyword">def</span> <span class="function">add_score</span>(<span class="keyword">self</span>, score):
+        <span class="keyword">self</span>.scores.<span class="function">append</span>(score)
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"تمت إضافة درجة {score} لـ {self.name}"</span>)
+    
+    <span class="keyword">def</span> <span class="function">get_average</span>(<span class="keyword">self</span>):
+        <span class="keyword">if</span> <span class="function">len</span>(<span class="keyword">self</span>.scores) == <span class="number">0</span>:
+            <span class="keyword">return</span> <span class="number">0</span>
+        <span class="keyword">return</span> <span class="function">sum</span>(<span class="keyword">self</span>.scores) / <span class="function">len</span>(<span class="keyword">self</span>.scores)
+    
+    <span class="keyword">def</span> <span class="function">display_info</span>(<span class="keyword">self</span>):
+        avg = <span class="keyword">self</span>.<span class="function">get_average</span>()
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"""
+    📋 معلومات الطالب:
+    الاسم: {self.name}
+    العمر: {self.age}
+    الصف: {self.grade}
+    المتوسط: {avg:.2f}
+    """</span>)
+
+<span class="comment"># استخدام الكلاس</span>
+student1 = <span class="function">Student</span>(<span class="string">"أحمد"</span>, <span class="number">12</span>, <span class="string">"السادس"</span>)
+student1.<span class="function">add_score</span>(<span class="number">95</span>)
+student1.<span class="function">add_score</span>(<span class="number">88</span>)
+student1.<span class="function">add_score</span>(<span class="number">92</span>)
+student1.<span class="function">display_info</span>()</div>
+                </div>
+
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="code-title">مثال 3: الوراثة (Inheritance)</span>
+                    </div>
+                    <div class="code-example"><span class="comment"># كلاس أساسي (Parent Class)</span>
+<span class="keyword">class</span> <span class="function">Animal</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(<span class="keyword">self</span>, name):
+        <span class="keyword">self</span>.name = name
+    
+    <span class="keyword">def</span> <span class="function">speak</span>(<span class="keyword">self</span>):
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{self.name} يصدر صوتاً"</span>)
+
+<span class="comment"># كلاس فرعي (Child Class) يرث من Animal</span>
+<span class="keyword">class</span> <span class="function">Dog</span>(<span class="function">Animal</span>):
+    <span class="keyword">def</span> <span class="function">speak</span>(<span class="keyword">self</span>):
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{self.name} يقول: هاو! هاو! 🐕"</span>)
+
+<span class="keyword">class</span> <span class="function">Cat</span>(<span class="function">Animal</span>):
+    <span class="keyword">def</span> <span class="function">speak</span>(<span class="keyword">self</span>):
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{self.name} يقول: مياو! 🐱"</span>)
+
+<span class="comment"># استخدام الكلاسات</span>
+dog = <span class="function">Dog</span>(<span class="string">"ريكس"</span>)
+cat = <span class="function">Cat</span>(<span class="string">"ميمي"</span>)
+
+dog.<span class="function">speak</span>()
+cat.<span class="function">speak</span>()</div>
+                </div>
+                <div class="output">ريكس يقول: هاو! هاو! 🐕
+ميمي يقول: مياو! 🐱</div>
+
+                <div class="tips-box">
+                    <h4>💡 مصطلحات OOP:</h4>
+                    <ul>
+                        <li><strong>Class (كلاس)</strong>: القالب أو التصميم (مثل تصميم سيارة)</li>
+                        <li><strong>Object (كائن)</strong>: النسخة الفعلية (مثل سيارة معينة)</li>
+                        <li><strong>Attribute (خاصية)</strong>: البيانات (مثل name, age)</li>
+                        <li><strong>Method (دالة)</strong>: الأفعال (مثل speak(), run())</li>
+                        <li><strong>self</strong>: يشير للكائن الحالي</li>
+                        <li><strong>__init__</strong>: دالة خاصة لإنشاء الكائن</li>
+                        <li><strong>Inheritance (الوراثة)</strong>: أخذ خصائص من كلاس آخر</li>
+                    </ul>
+                </div>
+
+                <div class="homework">
+                    <h3>📝 واجب منزلي - OOP</h3>
+                    <div class="homework-item">1. اعمل كلاس "كتاب" بخاصيات: العنوان، المؤلف، عدد الصفحات</div>
+                    <div class="homework-item">2. اعمل كلاس "سيارة" بدالة "تسريع" و "كبح"</div>
+                    <div class="homework-item">3. اعمل كلاس "حساب بنكي" مع إيداع وسحب</div>
+                    <div class="homework-item">4. اعمل كلاس "طائر" وكلاس "عصفور" يرث منه</div>
+                    <div class="homework-item">5. اعمل كلاس "لعبة" مع خاصية "اللعب" و "الإيقاف"</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============= مسائل محلولة ============= -->
+        <div id="problems" class="content-section">
+            <div class="lesson-card">
+                <h2 class="lesson-title">💡 مسائل محلولة - تدريب شامل</h2>
+                <p class="lesson-desc">
+                    هنا مجموعة من المسائل المتنوعة مع الحلول لتدريب شامل على كل ما تعلمناه!
+                </p>
+
+                <div class="problem-section">
+                    <h3>📌 المسألة 1: برنامج الآلة الحاسبة</h3>
+                    <p style="color: #555; margin: 15px 0; line-height: 1.8;">
+                        اعمل برنامج آلة حاسبة بسيطة تسمح للمستخدم بإدخال رقمين واختيار العملية (+, -, *, /)
+                    </p>
+                    <button class="solution-btn" onclick="toggleSolution('sol1')">👁️ عرض الحل</button>
+                    <div id="sol1" class="solution">
+                        <div class="code-block">
+                            <div class="code-example"><span class="keyword">print</span>(<span class="string">"=== آلة حاسبة بسيطة ==="</span>)
+
+num1 = <span class="function">float</span>(<span class="function">input</span>(<span class="string">"أدخل الرقم الأول: "</span>))
+operation = <span class="function">input</span>(<span class="string">"اختر العملية (+, -, *, /): "</span>)
+num2 = <span class="function">float</span>(<span class="function">input</span>(<span class="string">"أدخل الرقم الثاني: "</span>))
+
+<span class="keyword">if</span> operation == <span class="string">"+"</span>:
+    result = num1 + num2
+<span class="keyword">elif</span> operation == <span class="string">"-"</span>:
+    result = num1 - num2
+<span class="keyword">elif</span> operation == <span class="string">"*"</span>:
+    result = num1 * num2
+<span class="keyword">elif</span> operation == <span class="string">"/"</span>:
+    <span class="keyword">if</span> num2 != <span class="number">0</span>:
+        result = num1 / num2
+    <span class="keyword">else</span>:
+        result = <span class="string">"خطأ! لا يمكن القسمة على صفر"</span>
+<span class="keyword">else</span>:
+    result = <span class="string">"عملية غير صحيحة!"</span>
+
+<span class="keyword">print</span>(<span class="function">f</span><span class="string">"النتيجة: {result}"</span>)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-section">
+                    <h3>📌 المسألة 2: برنامج تخمين الرقم</h3>
+                    <p style="color: #555; margin: 15px 0; line-height: 1.8;">
+                        اعمل برنامج يختار رقم عشوائي بين 1 و 100 ويطلب من المستخدم تخمينه مع إعطاء تلميحات
+                    </p>
+                    <button class="solution-btn" onclick="toggleSolution('sol2')">👁️ عرض الحل</button>
+                    <div id="sol2" class="solution">
+                        <div class="code-block">
+                            <div class="code-example"><span class="keyword">import</span> random
+
+<span class="keyword">print</span>(<span class="string">"🎮 لعبة تخمين الرقم!"</span>)
+<span class="keyword">print</span>(<span class="string">"سأختار رقماً بين 1 و 100، حاول تخمينه!"</span>)
+
+secret_number = random.<span class="function">randint</span>(<span class="number">1</span>, <span class="number">100</span>)
+attempts = <span class="number">0</span>
+max_attempts = <span class="number">7</span>
+
+<span class="keyword">while</span> attempts < max_attempts:
+    guess = <span class="function">int</span>(<span class="function">input</span>(<span class="string">f"محاولة {attempts + 1}/{max_attempts} - خمن الرقم: "</span>))
+    attempts += <span class="number">1</span>
+    
+    <span class="keyword">if</span> guess == secret_number:
+        <span class="keyword">print</span>(<span class="function">f</span><span class="string">"🎉 مبروك! لقد فزت بعد {attempts} محاولة!"</span>)
+        <span class="keyword">break</span>
+    <span class="keyword">elif</span> guess < secret_number:
+        <span class="keyword">print</span>(<span class="string">"⬆️ الرقم أكبر من تخمينك!"</span>)
+    <span class="keyword">else</span>:
+        <span class="keyword">print</span>(<span class="string">"⬇️ الرقم أصغر من تخمينك!"</span>)
+<span class="keyword">else</span>:
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"😔 انتهت المحاولات! الرقم كان: {secret_number}"</span>)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-section">
+                    <h3>📌 المسألة 3: برنامج إدارة قائمة المهام</h3>
+                    <p style="color: #555; margin: 15px 0; line-height: 1.8;">
+                        اعمل برنامج لإدارة قائمة المهام: إضافة، حذف، عرض، وتمييز المهام المكتملة
+                    </p>
+                    <button class="solution-btn" onclick="toggleSolution('sol3')">👁️ عرض الحل</button>
+                    <div id="sol3" class="solution">
+                        <div class="code-block">
+                            <div class="code-example">tasks = []
+completed = []
+
+<span class="keyword">while</span> <span class="keyword">True</span>:
+    <span class="keyword">print</span>(<span class="string">"\n📋 قائمة المهام"</span>)
+    <span class="keyword">print</span>(<span class="string">"1. إضافة مهمة"</span>)
+    <span class="keyword">print</span>(<span class="string">"2. حذف مهمة"</span>)
+    <span class="keyword">print</span>(<span class="string">"3. عرض المهام"</span>)
+    <span class="keyword">print</span>(<span class="string">"4. إكمال مهمة"</span>)
+    <span class="keyword">print</span>(<span class="string">"5. خروج"</span>)
+    
+    choice = <span class="function">input</span>(<span class="string">"\nاختر رقم: "</span>)
+    
+    <span class="keyword">if</span> choice == <span class="string">"1"</span>:
+        task = <span class="function">input</span>(<span class="string">"أدخل المهمة: "</span>)
+        tasks.<span class="function">append</span>(task)
+        <span class="keyword">print</span>(<span class="string">"✅ تمت الإضافة!"</span>)
+    <span class="keyword">elif</span> choice == <span class="string">"2"</span>:
+        <span class="keyword">if</span> tasks:
+            <span class="keyword">for</span> i, task <span class="keyword">in</span> <span class="function">enumerate</span>(tasks):
+                <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{i+1}. {task}"</span>)
+            idx = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"رقم المهمة للحذف: "</span>)) - <span class="number">1</span>
+            <span class="keyword">if</span> <span class="number">0</span> <= idx < <span class="function">len</span>(tasks):
+                tasks.<span class="function">pop</span>(idx)
+                <span class="keyword">print</span>(<span class="string">"✅ تم الحذف!"</span>)
+        <span class="keyword">else</span>:
+            <span class="keyword">print</span>(<span class="string">"القائمة فارغة!"</span>)
+    <span class="keyword">elif</span> choice == <span class="string">"3"</span>:
+        <span class="keyword">if</span> tasks:
+            <span class="keyword">print</span>(<span class="string">"\n📝 المهام:"</span>)
+            <span class="keyword">for</span> i, task <span class="keyword">in</span> <span class="function">enumerate</span>(tasks):
+                <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{i+1}. {task}"</span>)
+        <span class="keyword">else</span>:
+            <span class="keyword">print</span>(<span class="string">"لا توجد مهام!"</span>)
+    <span class="keyword">elif</span> choice == <span class="string">"4"</span>:
+        <span class="keyword">if</span> tasks:
+            <span class="keyword">for</span> i, task <span class="keyword">in</span> <span class="function">enumerate</span>(tasks):
+                <span class="keyword">print</span>(<span class="function">f</span><span class="string">"{i+1}. {task}"</span>)
+            idx = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"رقم المهمة المكتملة: "</span>)) - <span class="number">1</span>
+            <span class="keyword">if</span> <span class="number">0</span> <= idx < <span class="function">len</span>(tasks):
+                completed.<span class="function">append</span>(tasks.<span class="function">pop</span>(idx))
+                <span class="keyword">print</span>(<span class="string">"🎉 تم إكمال المهمة!"</span>)
+    <span class="keyword">elif</span> choice == <span class="string">"5"</span>:
+        <span class="keyword">print</span>(<span class="string">"👋 وداعاً!"</span>)
+        <span class="keyword">break</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-section">
+                    <h3>📌 المسألة 4: برنامج إحصاء النصوص</h3>
+                    <p style="color: #555; margin: 15px 0; line-height: 1.8;">
+                        اعمل برنامج يحسب عدد الكلمات والحروف والجمل في نص معين
+                    </p>
+                    <button class="solution-btn" onclick="toggleSolution('sol4')">👁️ عرض الحل</button>
+                    <div id="sol4" class="solution">
+                        <div class="code-block">
+                            <div class="code-example">text = <span class="function">input</span>(<span class="string">"أدخل النص: "</span>)
+
+<span class="comment"># عدد الحروف (بدون مسافات)</span>
+letters = <span class="function">len</span>([c <span class="keyword">for</span> c <span class="keyword">in</span> text <span class="keyword">if</span> c != <span class="string">" "</span>])
+
+<span class="comment"># عدد الكلمات</span>
+words = text.<span class="function">split</span>()
+word_count = <span class="function">len</span>(words)
+
+<span class="comment"># عدد الجمل (نفترض أن الجملة تنتهي بـ . أو ! أو ?)</span>
+sentences = <span class="function">len</span>([c <span class="keyword">for</span> c <span class="keyword">in</span> text <span class="keyword">if</span> c <span class="keyword">in</span> <span class="string">".!?"</span>])
+
+<span class="keyword">print</span>(<span class="function">f</span><span class="string">"""
+📊 إحصائيات النص:
+عدد الحروف: {letters}
+عدد الكلمات: {word_count}
+عدد الجمل: {sentences}
+"""</span>)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="problem-section">
+                    <h3>📌 المسألة 5: برنامج جدول الضرب التفاعلي</h3>
+                    <p style="color: #555; margin: 15px 0; line-height: 1.8;">
+                        اعمل برنامج يطبع جدول الضرب لرقم معين بشكل جميل ومنسق
+                    </p>
+                    <button class="solution-btn" onclick="toggleSolution('sol5')">👁️ عرض الحل</button>
+                    <div id="sol5" class="solution">
+                        <div class="code-block">
+                            <div class="code-example">number = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"أدخل الرقم لجدول الضرب: "</span>))
+
+<span class="keyword">print</span>(<span class="function">f</span><span class="string">"\n📊 جدول ضرب {number}\n"</span>)
+<span class="keyword">print</span>(<span class="string">"=" * 25</span>)
+
+<span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(<span class="number">1</span>, <span class="number">13</span>):
+    result = number * i
+    <span class="keyword">print</span>(<span class="function">f</span><span class="string">"  {number} × {i:2d} = {result:3d}"</span>)
+
+<span class="keyword">print</span>(<span class="string">"=" * 25</span>)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>🎓 أكاديمية يقين للبرمجة</strong></p>
+            <p>إهداء من المهندس <strong>أحمد ياسر</strong> 💻</p>
+            <p>تابعنا على <a href="https://www.facebook.com/profile.php?id=61566310145283&locale=ar_AR" target="_blank" style="color: #e85d75;">Facebook</a> 📘</p>
+            <p style="margin-top: 15px; color: #888;">© 2025 - جميع الحقوق محفوظة</p>
+        </footer>
+    </div>
+
+    <!-- زر الواتساب العائم -->
+    <a href="https://wa.me/201024260339" target="_blank" class="whatsapp-float" title="تواصل معنا على WhatsApp">
+        💬
+    </a>
+
+    <script>
+        // دالة تبديل التبويبات
+        function showTab(tabId) {
+            // إخفاء كل الأقسام
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // إزالة التفعيل من كل الأزرار
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // إظهار القسم المطلوب
+            document.getElementById(tabId).classList.add('active');
+            
+            // تفعيل الزر المطلوب
+            event.target.classList.add('active');
+        }
+
+        // دالة نسخ الكود
+        function copyAllExamples(button) {
+            const card = button.closest('.lesson-card');
+            const codeBlocks = card.querySelectorAll('.code-example');
+            
+            let allCode = '';
+            codeBlocks.forEach((block, index) => {
+                // استخراج النص من الكود (بدون HTML tags)
+                const text = block.innerText || block.textContent;
+                allCode += `\n# مثال ${index + 1}\n${text}\n`;
+            });
+            
+            // نسخ للحافظة
+            navigator.clipboard.writeText(allCode).then(() => {
+                button.textContent = '✅ تم النسخ!';
+                setTimeout(() => {
+                    button.textContent = '📋 نسخ كل الأمثلة';
+                }, 2000);
+            });
+        }
+
+        // دالة إظهار/إخفاء الحلول
+        function toggleSolution(id) {
+            const solution = document.getElementById(id);
+            solution.classList.toggle('show');
+        }
+
+        // إضافة تأثيرات تفاعلية
+        document.addEventListener('DOMContentLoaded', () => {
+            // تأثير hover على البطاقات
+            const cards = document.querySelectorAll('.lesson-card');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    card.style.transform = 'translateY(-5px)';
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
